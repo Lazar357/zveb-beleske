@@ -1,0 +1,21 @@
+{
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "express": "^5.3.0",
+    "nodemon": "^3.1.14",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  },
+  "name": "zveb-beleske",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+      "dev": "nodemon --watch src --ext ts --exec tsx src/index.ts",
+      "build": "tsc",
+      "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
