@@ -1,0 +1,11 @@
+body{font-family:system-ui,sans-serif;max-width:720px;margin:0 auto;padding:1rem;color:#222}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #ddd;margin-bottom:1rem}
+nav{display:flex;gap:1rem;align-items:center}
+label{display:block;margin:.6rem 0}
+input,textarea{display:block;width:100%;padding:.4rem;box-sizing:border-box}
+button{padding:.4rem .9rem;cursor:pointer}
+button.danger{background:#b00020;color:#fff;border:0}
+form.inline{display:inline}
+.errors{background:#fde8e8;border:1px solid #e0a0a0;padding:.6rem 1.5rem}
+.note-text{white-space:pre-wrap;background:#f6f6f6;padding:.8rem;border-radius:4px}
+.notes li{margin:.3rem 0}

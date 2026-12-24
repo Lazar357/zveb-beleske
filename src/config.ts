@@ -13,7 +13,7 @@ if (jwtSecret.length < 32) throw new Error('JWT_SECRET mora biti duzine najmanje
 
 export const config = {
     port: Number(process.env.PORT),
-    host: process.env.HOST,
+    host: process.env.HOST ?? '',
     allowedOrigin: required('ALLOWED_ORIGIN'),
     jwtSecret,
     accessTtlSec: 15 * 60,
